@@ -19,3 +19,6 @@ if( function_exists( 'wpe_site' ) ) {
 # Long Running Process Daemon
 
 There's a daemon on WPEngine that silently eats long running processes. There's a flag that you can ask them to turn off to prevent this, but it's there by default. You get no errors when this occurs.
+
+# Push Deployment
+For some reason, feature branches (branches with / in the name) don't actually get deployed when you deploy them. This can be confusing. For this reason, we us a `staging` and a `production` branch to indicate what's on each server and to ensure proper deployment.
