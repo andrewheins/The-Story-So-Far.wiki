@@ -10,11 +10,12 @@ http://domain.com/wp-login.php?wpe-login=PWP_NAME
 
 If you'd like to detect if you're on a WP Engine install, it's best if you check for the existence of the wpe_site function.
 
+```
 <?php
 if( function_exists( 'wpe_site' ) ) {
 	// This site is hosted on WP Engine.
 }
-
+```
 
 # Long Running Process Daemon
 
