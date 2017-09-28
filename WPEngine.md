@@ -23,3 +23,6 @@ There's a daemon on WPEngine that silently eats long running processes. There's 
 
 # Push Deployment
 For some reason, feature branches (branches with / in the name) don't actually get deployed when you deploy them. This can be confusing. For this reason, we us a `staging` and a `production` branch to indicate what's on each server and to ensure proper deployment.
+
+# Cache Control
+You have no control over Cache-Control headers on WPEngine. If you want them to no-cache something, you have to make a formal request to support and they can do it at a specific url or subdirectory.
