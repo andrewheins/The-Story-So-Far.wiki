@@ -25,6 +25,6 @@ There's a daemon on WPEngine that silently eats long running processes. There's 
 For some reason, feature branches (branches with / in the name) don't actually get deployed when you deploy them. This can be confusing. For this reason, we us a `staging` and a `production` branch to indicate what's on each server and to ensure proper deployment.
 
 # Cache Control
-You have no control over Cache-Control headers on WPEngine. If you want them to no-cache something, you have to make a formal request to support and they can do it at a specific url or subdirectory.
+You have no control over Cache-Control headers on WPEngine. If you want them to no-cache something, you have to make a formal request to support and they can do it at a specific url or subdirectory. Unfortunately, by default, they only pass along a custom X-Cache: nocachepath header, so you have to ALSO make a very specific request to have the Cache-Control set properly, if you're relying on that.
 
 Query Strings requests are cached uniquely on WP Engine. So if you add a query string, ?foo=bar will get cached, ?foo=sing will be cached differently.
