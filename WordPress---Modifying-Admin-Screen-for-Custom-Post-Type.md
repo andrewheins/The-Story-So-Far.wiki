@@ -1,4 +1,5 @@
-`// Formatting People for WordPress Admin
+```
+// Formatting People for WordPress Admin
 function d5_columns_head($columns) {
   unset( $columns['title'] );
 
@@ -115,4 +116,5 @@ function posts_search_person($search, $query) {
     }
  
     return $search;
-}`
+}
+```
